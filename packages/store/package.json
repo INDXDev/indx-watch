@@ -10,10 +10,10 @@
     "./llm": "./src/node/anthropic.ts"
   },
   "dependencies": {
-    "@anthropic-ai/sdk": "^1.12.0",
+    "@anthropic-ai/sdk": "^1.17.0",
     "@indx-watch/bundle": "workspace:*",
     "aws4fetch": "^1.0.20",
-    "jose": "^6.2.18",
+    "jose": "^6.2.19",
     "zod": "^4.6.7"
   }
 }
