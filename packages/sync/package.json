@@ -10,6 +10,6 @@
   "dependencies": {
     "@indx-watch/bundle": "workspace:*",
     "@indx-watch/store": "workspace:*",
-    "modern-tar": "^0.8.6"
+    "modern-tar": "^0.8.7"
   }
 }
