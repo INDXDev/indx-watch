@@ -9,15 +9,15 @@
     "./worker": "./src/worker.ts"
   },
   "dependencies": {
-    "@hono/node-server": "^2.1.11",
+    "@hono/node-server": "^2.1.13",
     "@indx-watch/bundle": "workspace:*",
     "@indx-watch/core": "workspace:*",
     "@indx-watch/store": "workspace:*",
     "@indx-watch/sync": "workspace:*",
-    "@modelcontextprotocol/server": "^2.4.0",
+    "@modelcontextprotocol/server": "^2.6.0",
     "hono": "^4.13.19",
-    "jose": "^6.2.18",
-    "modern-tar": "^0.8.6",
+    "jose": "^6.3.1",
+    "modern-tar": "^0.8.7",
     "zod": "^4.6.7"
   }
 }
